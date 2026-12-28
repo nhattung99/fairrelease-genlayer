@@ -60,7 +60,7 @@ Known limits: the jury only sees public web pages (no logins), and if the seller
 Deployed to GenLayer studionet via GenLayer Studio.
 
 - Contract address: `0x1B3d1Ab60Fd77C213ec50F724B994B51E8aDD113`
-- Explorer: https://genlayer-explorer.vercel.app/address/0x1B3d1Ab60Fd77C213ec50F724B994B51E8aDD113
+- Explorer: https://explorer-studio.genlayer.com/address/0x1B3d1Ab60Fd77C213ec50F724B994B51E8aDD113
 - Deploy transaction: `0xfb251c33fa5d932f0f843506870fba4e7f2b552aad1dc32cf452cd71f0d2eab5` ([view](https://explorer-studio.genlayer.com/tx/0xfb251c33fa5d932f0f843506870fba4e7f2b552aad1dc32cf452cd71f0d2eab5))
 
 ## Deploy it yourself on GenLayer studionet
@@ -83,7 +83,7 @@ bun install                 # or: npm install
 bun run dev                 # or: npm run dev
 ```
 
-Open the app and press **Connect wallet**. The app adds or switches MetaMask to GenLayer studionet (RPC `https://studio.genlayer.com/api`, symbol GEN, explorer `https://genlayer-explorer.vercel.app`). Your wallet must already hold GEN on studionet, funded from the GenLayer Studio Accounts panel. Until `VITE_CONTRACT_ADDRESS` is set the app shows a "contract not configured yet" state.
+Open the app and press **Connect wallet**. The app adds or switches MetaMask to GenLayer studionet (RPC `https://studio.genlayer.com/api`, symbol GEN, explorer `https://explorer-studio.genlayer.com`). Your wallet must already hold GEN on studionet, funded from the GenLayer Studio Accounts panel. Until `VITE_CONTRACT_ADDRESS` is set the app shows a "contract not configured yet" state.
 
 Environment variables:
 

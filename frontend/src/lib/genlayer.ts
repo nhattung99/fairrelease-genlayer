@@ -20,7 +20,7 @@ export const CONTRACT_ADDRESS_INVALID = rawAddress !== '' && CONTRACT_ADDRESS ==
 export const STUDIONET_CHAIN_ID = studionet.id
 export const STUDIONET_CHAIN_ID_HEX = `0x${studionet.id.toString(16)}`
 export const STUDIONET_RPC_URL = 'https://studio.genlayer.com/api'
-export const EXPLORER_URL = 'https://genlayer-explorer.vercel.app'
+export const EXPLORER_URL = 'https://explorer-studio.genlayer.com'
 
 export function txUrl(hash: string): string {
   return `${EXPLORER_URL}/tx/${hash}`

@@ -1,6 +1,6 @@
 Network:          GenLayer studionet (via GenLayer Studio)
 Contract:         contracts/fair_release.py
 Contract address: 0x1B3d1Ab60Fd77C213ec50F724B994B51E8aDD113
-Explorer:         https://genlayer-explorer.vercel.app/address/0x1B3d1Ab60Fd77C213ec50F724B994B51E8aDD113
+Explorer:         https://explorer-studio.genlayer.com/address/0x1B3d1Ab60Fd77C213ec50F724B994B51E8aDD113
 Deploy tx hash:   0xfb251c33fa5d932f0f843506870fba4e7f2b552aad1dc32cf452cd71f0d2eab5
 Deploy tx link:   https://explorer-studio.genlayer.com/tx/0xfb251c33fa5d932f0f843506870fba4e7f2b552aad1dc32cf452cd71f0d2eab5
