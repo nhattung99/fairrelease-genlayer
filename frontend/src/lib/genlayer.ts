@@ -224,11 +224,26 @@ export async function writeAndWait(request: WriteRequest): Promise<string> {
   if (!CONTRACT_ADDRESS) throw new Error('The FairRelease contract is not configured yet.')
   const client = makeClient(request.account)
 
+  // studionet requires explicit fees on every write. The SDK simulates the call and
+  // returns {distribution, feeValue} (plus message allocations), so nothing is hardcoded.
+  // Every write in this app goes through this function, so none can skip the estimate.
+  const fees = await client.estimateTransactionFeesForWrite({
+    address: CONTRACT_ADDRESS,
+    functionName: request.functionName,
+    args: request.args,
+    value: request.value ?? 0n,
+  })
+
   const sent: unknown = await client.writeContract({
     address: CONTRACT_ADDRESS,
     functionName: request.functionName,
     args: request.args,
     value: request.value ?? 0n,
+    fees: {
+      distribution: fees.distribution,
+      feeValue: fees.feeValue,
+      messageAllocations: fees.messageAllocations,
+    },
   })
   if (typeof sent !== 'string') throw new Error('The wallet did not return a transaction hash.')
   request.onSigned?.(sent)

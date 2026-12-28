@@ -25,7 +25,7 @@ export function TxBanner({ tx, onDismiss }: { tx: TxState; onDismiss: () => void
 
   if (tx.phase === 'signing') {
     title = `${tx.label}: waiting for your signature`
-    body = 'Confirm the transaction in MetaMask. Nothing is sent until you approve.'
+    body = 'Estimating the network fee, then MetaMask will ask you to confirm. Nothing is sent until you approve.'
   } else if (tx.phase === 'consensus') {
     title = isJury ? 'The AI jury is deliberating' : `${tx.label}: waiting for validator consensus`
     body = isJury
