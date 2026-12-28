@@ -6,7 +6,8 @@ Built with [Arc Studio](https://studio.arc.io)
 
 | | |
 | --- | --- |
-| Live app | `<LIVE URL: add after the Vercel deploy>` |
+| Live app | https://fairrelease-genlayer.vercel.app |
+| GitHub | https://github.com/nhattung99/fairrelease-genlayer |
 | Demo video | `<VIDEO URL: add after recording>` |
 | Contract address (studionet) | `0x1B3d1Ab60Fd77C213ec50F724B994B51E8aDD113` |
 
