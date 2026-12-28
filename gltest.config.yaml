@@ -1,0 +1,15 @@
+# Config for the gltest suite. Point `url` at a running GenLayer Studio.
+networks:
+  default: localnet
+
+  localnet:
+    url: "http://127.0.0.1:4000/api"
+    leader_only: false
+
+  studionet:
+    id: 61999
+    url: "https://studio.genlayer.com/api"
+    leader_only: false
+
+paths:
+  contracts: "contracts"
